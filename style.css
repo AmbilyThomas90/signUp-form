@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/* body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  color: rgb(134, 104, 104);
+text-align: center;
+  background: #362d2d;
+} */
+ body {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  height: 100vh;           /* Full viewport height */
+  margin: 0;               /* Remove default margin */
+  background: #f4f4f4;
+}
+
+h2{
+    color: #b8d3f2;
+}
+div{
+    text-align: center;
+}
+/* form {
+  background: white;
+  padding: 20px;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+} */
+body {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  height: 100vh;           /* Full viewport height */
+  margin: 0;               /* Remove default margin */
+  background: #f4f4f4;
+}
+
+#signupForm {
+  background: white;
+  padding: 20px;
+  max-width: 400px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+
+  float:left;
+
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 5px;
+  border-radius: 10px;
+}
+/* Checkbox container */
+.checkbox-container {
+  display: flex;          /* Checkbox + text in row */
+  align-items: center;    /* Center vertically */
+  gap: 8px;               /* Space between checkbox and text */
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+/* Reset input checkbox style */
+.checkbox-container input[type="checkbox"] {
+  width: auto;   /* Prevent stretching full width */
+  margin: 0;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  display: block;
+  margin-bottom: 5px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
